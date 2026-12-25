@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Booking</title>
+</head>
+<body>
+<nav>
+<a href="index.html">Home</a>
+<a href="packages.html">Tour Packages</a>
+<a href="gallery.html">Gallery</a>
+<a href="about.html">About Us</a>
+<a href="booking.html">Booking</a>
+</nav>
+<h2>Book Your Tour</h2>
+<p>Apni preferred destination aur travel details submit karen. Hamari team availability confirm karke aap ko package, hotel aur transport ki malumat faraham karegi.</p>
+<form>
+<h3>Contact Information</h3>
+<label>Full Name:</label><input type="text" placeholder="Apna naam likhen" required>
+<label>Phone:</label><input type="tel" placeholder="03xx-xxxxxxx" required>
+<label>Email:</label><input type="email" placeholder="Email likhen" required>
+<label>Emergency Contact:</label><input type="tel" placeholder="Emergency phone number">
+<h3>Trip Details</h3>
+<label>Select Destination:</label>
+<select><option>Hunza Valley</option><option>Skardu</option><option>Murree</option><option>Swat</option><option>Kashmir</option></select>
+<label>Package Type:</label>
+<select><option>Standard Package</option><option>Family Package</option><option>Couple Package</option><option>Custom Group Package</option></select>
+<label>Travel Date:</label><input type="date">
+<label>Trip Duration:</label><select><option>3 Days</option><option>4 Days</option><option>5 Days</option><option>7 Days</option></select>
+<label>Number of Travelers:</label><input type="number" min="1" placeholder="e.g. 4" required>
+<label>Number of Rooms:</label><input type="number" min="1" placeholder="e.g. 2">
+<label>Hotel Preference:</label><select><option>Standard Hotel</option><option>Comfort Hotel</option><option>Guest House</option></select>
+<label>Gender:</label><br>
+<input type="radio" name="g" value="male"> Male
+<input type="radio" name="g" value="female"> Female
+<input type="radio" name="g" value="other"> Prefer not to say <br><br>
+<label>Special Requests:</label><textarea rows="4" placeholder="Diet, accessibility, pickup location or other requirements"></textarea>
+<label>Additional Message:</label><textarea rows="3" placeholder="Any questions or information for our booking team"></textarea>
+<p><b>Before submitting:</b> Please confirm that your travel dates and number of travelers are correct. Final prices depend on hotel availability, season and transport conditions.</p>
+<input type="submit" value="Book Now">
+<input type="reset" value="Clear">
+</form>
+<section>
+<h3>What Happens After Booking?</h3>
+<ol>
+<li>Our team checks destination and hotel availability.</li>
+<li>A package summary and final estimated cost is prepared.</li>
+<li>The booking team confirms payment and departure instructions.</li>
+<li>You receive your itinerary and meeting point details before travel.</li>
+</ol>
+</section>
+<section>
+<h3>Need Package Details First?</h3>
+<p>Compare destinations, facilities and prices on our <a href="packages.html">tour packages</a> page before submitting this form.</p>
+</section>
+</body>
+</html>
